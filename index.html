@@ -4,46 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sonntagmorgen</title>
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23e8a33d'/%3E%3C/svg%3E">
 <style>
-  :root { --bg:#f7f1e8; --fg:#2b2622; --muted:#7a7067; --sun:#e8a33d; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#17151a; --fg:#efe8df; --muted:#9c938a; }
-  }
-  * { box-sizing:border-box; margin:0; }
-  body {
-    min-height:100svh; display:flex; flex-direction:column; align-items:center; padding:2rem;
-    background:var(--bg); color:var(--fg); text-align:center;
-    font-family: ui-serif, Georgia, "Times New Roman", serif;
-  }
-  main { margin:auto 0; }
-  footer { margin-top:3rem; color:var(--muted); font-size:.85rem; line-height:1.6; }
-  footer h2 { font-size:.85rem; font-weight:600; }
-  footer address { font-style:normal; }
-  footer a { color:inherit; }
-  .sun {
-    width:7rem; height:3.5rem; margin:0 auto; border-radius:7rem 7rem 0 0;
-    background:var(--sun);
-  }
-  .line { width:14rem; height:1px; margin:0 auto 2rem; background:var(--muted); }
-  h1 { font-size:clamp(2rem, 8vw, 3.5rem); font-weight:400; letter-spacing:.02em; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { min-height:100vh; padding:2rem 1rem; text-align:center; line-height:1.55; }
+main { max-width:38rem; margin:0 auto; }
+footer { margin-top:3rem; font-size:.8rem; opacity:.75; }
+footer h2 { font-size:.8rem; }
+address { font-style:normal; }
+a { color:inherit; }
+
+body { background:#f3efe6; color:#2d2924; font-family:Georgia,"Times New Roman",serif; }
+h1 { font-weight:400; font-size:2.2rem; margin-bottom:1rem; }
+.plaque { border:6px double #8a6d3b; padding:2rem 1.5rem; background:#fbf8f1; }
+.small { margin-top:1.5rem; font-style:italic; opacity:.75; }
+dl { margin-top:1.5rem; } dt { font-weight:bold; margin-top:.8rem; }
+
 </style>
 </head>
 <body>
 <main>
-  <div class="sun" aria-hidden="true"></div>
-  <div class="line" aria-hidden="true"></div>
-  <h1>Sonntagmorgen</h1>
+
+<div class="plaque">
+<p>Denkmalgeschützte Webseite</p>
+<h1>Hier war einmal richtig was los.</h1>
+<p>An dieser Stelle drängten sich einst Tausende* Besucher. Heute kommt gelegentlich ein Suchmaschinen-Bot vorbei, aus Pflichtgefühl.</p>
+<dl>
+<dt>Blütezeit</dt><dd>Ein Dienstagnachmittag</dd>
+<dt>Niedergang</dt><dd>Mittwoch</dd>
+<dt>Heutiger Nutzen</dt><dd>Keiner. Bitte trotzdem nicht berühren.</dd>
+</dl>
+<p class="small">*Schätzung des Betreibers. Sehr großzügig.</p>
+</div>
+
 </main>
-<footer>
-  <h2>Impressum</h2>
-  <address>
-    David Kasper<br>
-    Nationalparksiedlung 59/2/4<br>
-    7132 Frauenkirchen, Burgenland, Österreich<br>
-    <a href="mailto:david.kasper@tutanota.com">david.kasper@tutanota.com</a>
-  </address>
-</footer>
+<footer><h2>Impressum</h2><address>David Kasper<br>Nationalparksiedlung 59/2/4<br>7132 Frauenkirchen, Burgenland, Österreich<br><a href="mailto:david.kasper@tutanota.com">david.kasper@tutanota.com</a></address></footer>
 </body>
 </html>
