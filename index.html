@@ -12,53 +12,60 @@ footer { margin-top:3rem; font-size:.8rem; opacity:.75; }
 footer h2 { font-size:.8rem; }
 address { font-style:normal; }
 a { color:inherit; }
-.guest { margin-top:2rem; border:1px solid #8a6d3b; background:#fbf8f1; padding:1.5rem; text-align:left; }
-.guest h2 { text-align:center; font-weight:400; }
-.guest p { text-align:center; font-style:italic; opacity:.75; font-size:.9rem; }
-.guest ul { list-style:none; }
-.guest li { border-top:1px solid #e3d9c3; padding:.7rem 0; margin-top:.3rem; }
-.guest b { display:block; font-size:.85rem; color:#8a6d3b; }
+.badge { margin-top:1.5rem; }
+.badge svg { max-width:100%; height:auto; }
+.entry { text-align:left; border-top:2px dashed #555; padding:.5rem 0; }
+.entry b { color:#0ff; }
 
-body { background:#f3efe6; color:#2d2924; font-family:Georgia,"Times New Roman",serif; }
-h1 { font-weight:400; font-size:2.2rem; margin-bottom:1rem; }
-.plaque { border:6px double #8a6d3b; padding:2rem 1.5rem; background:#fbf8f1; }
-.small { margin-top:1.5rem; font-style:italic; opacity:.75; }
-dl { margin-top:1.5rem; } dt { font-weight:bold; margin-top:.8rem; }
+body { background:#000060; color:#fff; font-family:"Comic Sans MS","Comic Neue",cursive; }
+h1 { overflow-wrap:anywhere; color:#ff0; font-size:clamp(1.6rem,6vw,2.4rem); text-shadow:3px 3px #f0f; }
+.box { border:4px ridge #c0c0c0; background:#000; padding:1rem; margin-top:1.5rem; }
+.count { font-family:monospace; font-size:2rem; color:#0f0; letter-spacing:.4rem; }
+body { overflow-x:hidden; }
+.ticker { width:100vw; margin:1.5rem 0 0 calc(50% - 50vw); overflow:hidden; white-space:nowrap; border-top:4px ridge #c0c0c0; border-bottom:4px ridge #c0c0c0; background:#000; color:#f55; font-weight:bold; font-size:clamp(2.5rem,9vw,5rem); padding:.5rem 0; }
+.ticker span { display:inline-block; padding-left:100%; animation:roll 14s linear infinite; }
+@keyframes roll { to { transform:translateX(-100%); } }
+@media (prefers-reduced-motion:reduce) { .ticker { white-space:normal; font-size:2rem; } .ticker span { padding-left:0; animation:none; } }
 
 </style>
 </head>
 <body>
 <main>
 
-<div class="plaque">
-<p>Denkmalgeschützte Webseite</p>
-<h1>Hier war einmal richtig was los.</h1>
-<p>An dieser Stelle drängten sich einst Tausende* Besucher. Heute kommt gelegentlich ein Suchmaschinen-Bot vorbei, aus Pflichtgefühl.</p>
-<dl>
-<dt>Blütezeit</dt><dd>Ein Dienstagnachmittag</dd>
-<dt>Niedergang</dt><dd>Mittwoch</dd>
-<dt>Heutiger Nutzen</dt><dd>Keiner. Bitte trotzdem nicht berühren.</dd>
-</dl>
-<p class="small">*Schätzung des Betreibers. Sehr großzügig.</p>
+<h1>★ Willkommen auf sonntagmorgen.at ★</h1>
+<p class="ticker"><span>★ NEU!!! Jetzt komplett sinnlos!!! ★</span></p>
+<div class="box"><p>Dein Besuch Nummer</p><p class="count" id="count">0000001</p><p>(Gezählt wird nur auf deinem Gerät. Mehr Publikum gibt es eh nicht.)</p></div>
+<div class="box"><h2>📖 Gästebuch 📖</h2>
+<p class="entry"><b>SurferMaus_99:</b> coole seite!!! besuch auch meine</p>
+<p class="entry"><b>Admin:</b> Danke! Deine gibt es auch nicht mehr.</p>
+<p class="entry"><b>xX_DarkLord_Xx:</b> wie macht man die schrift so bunt?? antworte bitte per Fax</p>
+<p class="entry"><b>Kevin:</b> ERSTER!!!</p>
+<p class="entry"><b>Admin:</b> Kevin, du bist der Vierte. Es waren vier Jahre Zeit.</p>
+<p class="entry"><b>Herbert:</b> Ich wollte eigentlich ein Kochrezept.</p>
+<p class="entry"><b>ModemMartin:</b> Seite lädt seit 1999. Sieht vielversprechend aus.</p>
+<p class="entry"><b>Frau Gruber:</b> Wo kann man hier etwas bestellen? Und was?</p>
+<p class="entry"><b>Ein Vertipper:</b> Entschuldigung, falsche Adresse. Schön haben Sie es hier.</p>
+<p class="entry"><b>Admin:</b> Das Gästebuch ist wegen Überfüllung nicht geschlossen.</p>
 </div>
+<p class="box">🚧 Diese Seite ist seit sehr langer Zeit im Aufbau. 🚧<br>Optimiert für 800×600.</p>
 
-<section class="guest">
-<h2>Exponat: Das Gästebuch</h2>
-<p>Original erhalten. Neue Einträge werden nicht angenommen.</p>
-<ul>
-<li><b>SurferMaus_99</b><span>coole seite!!! besuch auch meine</span></li>
-<li><b>Admin</b><span>Danke! Deine gibt es auch nicht mehr.</span></li>
-<li><b>Suchmaschinen-Bot</b><span>Ich war hier. Ich komme nicht wieder. Doch, nächsten Dienstag. Ich muss.</span></li>
-<li><b>Herbert</b><span>Ich wollte eigentlich ein Kochrezept.</span></li>
-<li><b>Kevin</b><span>ERSTER!!!</span></li>
-<li><b>Admin</b><span>Kevin, du bist der Vierte. Es waren vier Jahre Zeit.</span></li>
-<li><b>Anonym</b><span>Habe 20 Minuten auf das Intro-Video gewartet. Es gibt keines.</span></li>
-<li><b>Frau Gruber</b><span>Wo kann man hier etwas bestellen? Und was?</span></li>
-<li><b>Ein Vertipper</b><span>Entschuldigung, falsche Adresse. Schön haben Sie es hier.</span></li>
-<li><b>Admin</b><span>Das Gästebuch ist wegen Überfüllung nicht geschlossen.</span></li>
-</ul>
-</section>
+<p class="badge"><svg width="264" height="93" viewBox="0 0 88 31" role="img" aria-label="Am besten mit Netscape Navigator">
+<rect width="88" height="31" fill="#c0c0c0"/><path d="M0 0H88L86 2H2V29L0 31Z" fill="#fff"/><path d="M88 0V31H0L2 29H86V2Z" fill="#555"/>
+<rect x="3" y="3" width="25" height="25" fill="#003c46"/>
+<g stroke="#fff" stroke-width="1" fill="none"><circle cx="15.5" cy="15.5" r="7"/><path d="M15.5 5v21M5 15.5h21M8 8l15 15M23 8L8 23"/></g><circle cx="15.5" cy="15.5" r="2.5" fill="#ffd700"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#000"><text x="57" y="10" font-size="6">Am besten mit</text><text x="57" y="19" font-size="9" font-weight="bold">Netscape</text><text x="57" y="26" font-size="6">Navigator 3.0</text></g>
+</svg></p>
 </main>
 <footer><h2>Impressum</h2><address>David Kasper<br>Nationalparksiedlung 59/2/4<br>7132 Frauenkirchen, Burgenland, Österreich<br><a href="mailto:david.kasper@tutanota.com">david.kasper@tutanota.com</a></address></footer>
+<script>
+(function () {
+  var n = 1;
+  try {
+    n = (parseInt(localStorage.getItem('besuche'), 10) || 0) + 1;
+    localStorage.setItem('besuche', n);
+  } catch (e) {}
+  document.getElementById('count').textContent = String(n).padStart(7, '0');
+})();
+</script>
 </body>
 </html>
