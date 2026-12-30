@@ -14,10 +14,15 @@
   }
   * { box-sizing:border-box; margin:0; }
   body {
-    min-height:100svh; display:grid; place-items:center; padding:2rem;
+    min-height:100svh; display:flex; flex-direction:column; align-items:center; padding:2rem;
     background:var(--bg); color:var(--fg); text-align:center;
     font-family: ui-serif, Georgia, "Times New Roman", serif;
   }
+  main { margin:auto 0; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.85rem; line-height:1.6; }
+  footer h2 { font-size:.85rem; font-weight:600; }
+  footer address { font-style:normal; }
+  footer a { color:inherit; }
   .sun {
     width:7rem; height:3.5rem; margin:0 auto; border-radius:7rem 7rem 0 0;
     background:var(--sun);
@@ -34,5 +39,15 @@
   <h1>Sonntagmorgen</h1>
   <p>Hier entsteht etwas. In Ruhe.</p>
 </main>
+<footer>
+  <h2>Impressum</h2>
+  <address>
+    David Kasper<br>
+    Nationalparksiedlung 59/2/4<br>
+    7132 Frauenkirchen, Burgenland, Österreich<br>
+    <a href="tel:+436803029654">+43 680 3029654</a><br>
+    <a href="mailto:david.kasper@tutanota.com">david.kasper@tutanota.com</a>
+  </address>
+</footer>
 </body>
 </html>
